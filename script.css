@@ -1,0 +1,140 @@
+#cabecaralho{
+    background-color: blueviolet;
+    border-bottom: 2px solid blueviolet;
+    height: 40px;
+    
+
+}
+#botoes{
+    display: flex;
+    margin-left: 79%;
+    gap: 10%;
+    color: blueviolet;
+
+}
+
+#botoes button {
+    background-color: blueviolet;
+    border: none;
+    color: white;
+    margin-top: 5%;
+}
+/* ------------------------------------------------------------------------------- */
+
+.Ola_Demonstracao{
+    margin-left: 4%;
+    margin-top: 7%;
+    font-size: 180%;
+}
+
+#card_azulzinho{
+    background-color: rgba(0, 255, 255, 0.247);
+    border-radius: 10px;
+    margin-left: 4%;
+    width: 90%;
+    border-top: 1px solid rgba(0, 255, 255, 0);
+    border-bottom: 10px solid rgba(0, 255, 255, 0);
+    margin-top: 6%;
+    font-size: 70%;
+}
+
+#card_azulzinho h1, p{
+    margin-left: 3%;
+}
+
+
+/* ------------------------------------------------------------------------------- */
+
+#cards{
+    display: flex;
+}
+#lado_esqurdo{
+
+    width: 30%;
+    margin-left: 4%;
+    margin-top: 5%;
+
+}
+
+#parte_de_cima{
+    display: flex;
+    gap: 10%;
+
+}
+#parte_de_baxo{
+    margin-top: 7%;
+    display: flex;
+    gap: 10%;
+}
+#card{
+    border-radius: 10px;
+    
+    background-color: rgba(0, 255, 255, 0.137);
+    width: 100%;
+    height: 50%;
+}
+/* ------------------------------------------------------------------------------- */
+#lado_direito{
+    margin-left: 5%;
+    width: 55%;
+    margin-top: 5%;
+    background-color: blueviolet;
+    border-radius: 10px;
+    color: white;
+}
+
+
+
+
+#card_lado_direito h1{
+
+    font-size: 150%;
+    margin-left: 15%;
+    margin-right: 30%;
+    
+    
+}
+#card_lado_direito p{
+    margin-left: 15%;
+    margin-right: 30%;
+    font-size: 80%;
+    
+  
+    
+}
+#card_lado_direito button{
+    margin-left: 15%;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid white;
+    color: blueviolet;
+    border-radius: 10px;
+    
+}
+
+
+.duvidas{
+    margin-top: 9%;
+
+}
+
+#card_interacao{
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 1px solid black;
+    position: absolute;
+    top: 7%;
+    width: 20%;
+    left:76% ;
+}
+
+#sei_la{
+    border-top: 1px solid black;
+}
+
+main{
+    position: relative;
+}
+
+
+
+
